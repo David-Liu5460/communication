@@ -14,6 +14,10 @@ import (
 // 在客户端我们很多地方会用到CurUser，因此我们将其作为全局
 var CurUser model.CurUser
 
+type UserProcess struct {
+	// 暂时不需要字段..
+}
+
 // 给关联一个用户登录的方法
 // 写一个函数，完成登录
 func (this *UserProcess) Login(userId int, userPwd string) (err error) {
